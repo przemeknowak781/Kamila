@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strona nie znaleziona — Design K. Interior Studio</title>
+  <meta name="description" content="Zgubiliśmy tę stronę. Wróć do strony głównej.">
+
+  <meta property="og:title" content="Strona nie znaleziona">
+  <meta property="og:description" content="Zgubiliśmy tę stronę. Wróć do strony głównej.">
+  <meta property="og:image" content="/assets/images/og/og-default.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://designk.pl/404.html">
+  <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
+
+  <!-- Google Fonts: Cormorant Garamond + Inter with Polish subset (latin-ext) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin,latin-ext">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+
+  <style>
+    .page-404 {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--sp-6) var(--grid-gutter-mobile);
+    }
+    .page-404__inner {
+      max-width: 560px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--sp-3);
+    }
+    .page-404__eyebrow {
+      font-family: var(--font-body);
+      font-size: var(--fs-eyebrow);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--color-ink-soft);
+    }
+    .page-404__title {
+      font-size: var(--fs-display);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .page-404__text {
+      font-size: var(--fs-body);
+      color: var(--color-ink-soft);
+      margin-inline: auto;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-2) var(--sp-4);
+      font-family: var(--font-body);
+      font-size: var(--fs-small);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: var(--radius-sm);
+      transition: background var(--dur-fast) var(--ease-out),
+                  color var(--dur-fast) var(--ease-out);
+    }
+    .btn-primary {
+      background: var(--color-ink);
+      color: var(--color-ink-inverse);
+      margin-top: var(--sp-3);
+    }
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--color-walnut);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+  <!-- HEADER placeholder -->
+  <main id="main">
+    <section class="page-404">
+      <div class="page-404__inner">
+        <p class="page-404__eyebrow">— BŁĄD 404</p>
+        <h1 class="page-404__title">404</h1>
+        <p class="page-404__text">Zgubiliśmy tę stronę. Bywa.</p>
+        <a class="btn btn-primary" href="/">Wróć na stronę główną</a>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER placeholder -->
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
