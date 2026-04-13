@@ -1,2 +1,3 @@
-/* filled by later tasks */
+import './nav.js';
+
 export {};

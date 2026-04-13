@@ -1,1 +1,394 @@
-/* filled by later tasks */
+/* ============================================================
+   Components — Design K. Interior Studio
+   Editorial luxury aesthetic, reusable building blocks.
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. Buttons
+   ------------------------------------------------------------ */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-1);
+  padding: 14px 32px;
+  font-family: var(--font-body);
+  font-size: 0.9375rem; font-weight: 500;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out),
+              background-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+  text-decoration: none;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--color-ink); color: var(--color-ink-inverse); }
+.btn-primary:hover { background: var(--color-walnut); }
+.btn-outline { border-color: var(--color-ink); color: var(--color-ink); }
+.btn-outline:hover { background: var(--color-ink); color: var(--color-ink-inverse); }
+.btn-ghost { padding: 0; text-decoration: underline; text-underline-offset: 6px; }
+.btn-ghost:hover { color: var(--color-walnut); }
+
+/* ------------------------------------------------------------
+   2. Eyebrow
+   ------------------------------------------------------------ */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: var(--sp-1);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  font-family: var(--font-body);
+}
+.eyebrow::before { content: "—"; }
+
+/* ------------------------------------------------------------
+   3. Navbar (site-header)
+   ------------------------------------------------------------ */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  transition: background-color var(--dur-base) var(--ease-out), border-color var(--dur-base) var(--ease-out);
+  border-bottom: 1px solid transparent;
+}
+.site-header.is-scrolled {
+  background: var(--color-cream);
+  border-bottom-color: var(--color-line);
+}
+.site-header__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-block: var(--sp-2);
+}
+.site-header__logo img { height: 48px; width: auto; }
+.site-nav__list {
+  display: flex; align-items: center; gap: var(--sp-4);
+  list-style: none; padding: 0; margin: 0;
+  font-family: var(--font-body); font-size: 0.9375rem;
+}
+.site-nav__list a { transition: color var(--dur-fast) var(--ease-out); }
+.site-nav__list a:hover { color: var(--color-walnut); }
+.site-nav__toggle {
+  display: none;
+  width: 44px; height: 44px;
+  flex-direction: column; justify-content: center; gap: 6px;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.site-nav__toggle span {
+  display: block; width: 24px; height: 1px; background: var(--color-ink);
+  transition: transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast);
+}
+.site-nav__toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+.site-nav__toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+
+.mobile-menu {
+  position: fixed; inset: 0; top: 72px;
+  background: var(--color-bg);
+  padding: var(--sp-5) var(--sp-3);
+  display: none;
+}
+.mobile-menu[aria-hidden="false"] { display: block; }
+.mobile-menu ul {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: var(--sp-3);
+  font-family: var(--font-display); font-size: var(--fs-h2);
+}
+
+@media (max-width: 767px) {
+  .site-nav { display: none; }
+  .site-nav__toggle { display: flex; }
+}
+
+/* ------------------------------------------------------------
+   4. Footer (site-footer)
+   ------------------------------------------------------------ */
+.site-footer {
+  background: var(--color-ink);
+  color: var(--color-ink-inverse);
+  padding-block: var(--sp-6) var(--sp-3);
+  margin-top: var(--sp-9);
+}
+.site-footer__grid {
+  display: grid; gap: var(--sp-5);
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .site-footer__grid { grid-template-columns: 1.5fr 1fr 1fr; }
+}
+.site-footer h4 {
+  font-family: var(--font-body);
+  font-size: var(--fs-eyebrow); text-transform: uppercase; letter-spacing: 0.24em;
+  color: var(--color-stone);
+  margin-bottom: var(--sp-2);
+}
+.site-footer ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-1); font-size: 0.9375rem; }
+.site-footer a:hover { color: var(--color-taupe); }
+.site-footer__bottom {
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-3);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-2);
+  font-size: var(--fs-small); color: var(--color-stone);
+}
+.site-footer__logo { max-width: 160px; margin-bottom: var(--sp-3); }
+.site-footer__tagline { font-family: var(--font-display); font-size: var(--fs-h4); color: var(--color-bg); }
+
+/* ------------------------------------------------------------
+   5. Project Card
+   ------------------------------------------------------------ */
+.project-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--color-stone);
+  color: var(--color-ink-inverse);
+}
+.project-card__image {
+  aspect-ratio: 4/5;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease-out);
+}
+.project-card:hover .project-card__image { transform: scale(1.04); }
+.project-card__overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(43,28,22,0.75) 0%, rgba(43,28,22,0.2) 45%, transparent 65%);
+  padding: var(--sp-4);
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+.project-card__meta {
+  font-size: var(--fs-eyebrow);
+  text-transform: uppercase; letter-spacing: 0.24em;
+  margin-bottom: var(--sp-1);
+  opacity: 0.85;
+}
+.project-card__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  color: inherit;
+}
+
+/* ------------------------------------------------------------
+   6. Marquee
+   ------------------------------------------------------------ */
+.marquee {
+  overflow: hidden;
+  border-block: 1px solid var(--color-line);
+  padding-block: var(--sp-3);
+  background: var(--color-bg);
+}
+.marquee__track {
+  display: flex; gap: var(--sp-5);
+  animation: marquee 40s linear infinite;
+  width: max-content;
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  color: var(--color-ink-soft);
+}
+.marquee__track span { white-space: nowrap; }
+.marquee__track span::after {
+  content: "·"; margin-left: var(--sp-5); color: var(--color-taupe);
+}
+.marquee:hover .marquee__track { animation-play-state: paused; }
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* ------------------------------------------------------------
+   7. Section Header
+   ------------------------------------------------------------ */
+.section-header {
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  margin-bottom: var(--sp-5);
+}
+.section-header__title { font-size: var(--fs-h2); }
+.section-header__divider {
+  width: 64px; height: 1px; background: var(--color-ink); margin-top: var(--sp-2);
+}
+
+/* ------------------------------------------------------------
+   8. Form Fields
+   ------------------------------------------------------------ */
+.form { display: flex; flex-direction: column; gap: var(--sp-3); }
+.field {
+  position: relative;
+  border-bottom: 1px solid var(--color-line-strong);
+  padding-top: var(--sp-3);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.field:focus-within { border-bottom-color: var(--color-walnut); }
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: var(--sp-1) 0 var(--sp-2);
+  border: none; background: transparent;
+  font-size: var(--fs-body);
+  outline: none;
+}
+.field textarea { min-height: 120px; resize: vertical; }
+.field label {
+  position: absolute; left: 0; top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--fs-body);
+  color: var(--color-ink-soft);
+  pointer-events: none;
+  transition: all var(--dur-fast) var(--ease-out);
+}
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label,
+.field textarea:focus + label,
+.field textarea:not(:placeholder-shown) + label,
+.field select:focus + label,
+.field:has(select:not([value=""])) label {
+  top: 0; transform: translateY(0);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--color-ink);
+}
+.field-checkbox {
+  display: flex; gap: var(--sp-2); align-items: flex-start;
+  border: none; padding-top: 0;
+}
+.field-checkbox input { width: auto; margin-top: 4px; }
+.field-checkbox label {
+  position: static; transform: none;
+  font-size: var(--fs-small); color: var(--color-ink-soft);
+  pointer-events: auto;
+}
+.form__status {
+  font-size: var(--fs-small);
+  color: var(--color-ink-soft);
+  min-height: 1.5em;
+}
+
+/* ------------------------------------------------------------
+   9. Accordion (FAQ)
+   ------------------------------------------------------------ */
+.accordion { display: flex; flex-direction: column; border-top: 1px solid var(--color-line); }
+.accordion__item { border-bottom: 1px solid var(--color-line); }
+.accordion__summary {
+  display: flex; justify-content: space-between; align-items: center; gap: var(--sp-3);
+  padding: var(--sp-3) 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+  cursor: pointer;
+  list-style: none;
+}
+.accordion__summary::-webkit-details-marker { display: none; }
+.accordion__summary::after {
+  content: "+"; font-size: 1.5em; transition: transform var(--dur-fast) var(--ease-out);
+  color: var(--color-taupe);
+}
+.accordion__item[open] .accordion__summary::after { content: "−"; }
+.accordion__content {
+  padding: 0 0 var(--sp-3);
+  max-width: var(--container-prose);
+  color: var(--color-ink-soft);
+}
+
+/* ------------------------------------------------------------
+   10. Package Card
+   ------------------------------------------------------------ */
+.package {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-4);
+  padding-block: var(--sp-6);
+  border-bottom: 1px solid var(--color-line);
+}
+@media (min-width: 768px) {
+  .package { grid-template-columns: 1fr 2fr; gap: var(--sp-7); }
+}
+.package__number {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 10vw, 7rem);
+  line-height: 1;
+  color: var(--color-taupe);
+}
+.package__title { font-size: var(--fs-h2); margin-bottom: var(--sp-2); }
+.package__intro { color: var(--color-ink-soft); margin-bottom: var(--sp-4); max-width: 60ch; }
+.package__list {
+  list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-2);
+  margin-bottom: var(--sp-4);
+}
+.package__list li {
+  padding-left: var(--sp-3); position: relative;
+}
+.package__list li::before {
+  content: "—"; position: absolute; left: 0; color: var(--color-taupe);
+}
+.package__price {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  margin-bottom: var(--sp-3);
+}
+
+/* ------------------------------------------------------------
+   11. Blog Card
+   ------------------------------------------------------------ */
+.blog-card {
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  padding-block: var(--sp-4);
+  border-top: 1px solid var(--color-line);
+}
+.blog-card__meta {
+  display: flex; gap: var(--sp-3);
+  font-size: var(--fs-eyebrow);
+  text-transform: uppercase; letter-spacing: 0.24em;
+  color: var(--color-ink-soft);
+}
+.blog-card__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+}
+.blog-card__excerpt { color: var(--color-ink-soft); max-width: 65ch; }
+.blog-card__link {
+  align-self: flex-start;
+  font-size: var(--fs-small);
+  text-decoration: underline; text-underline-offset: 4px;
+}
+.blog-card__link:hover { color: var(--color-walnut); }
+
+/* ------------------------------------------------------------
+   12. CTA Banner (dark)
+   ------------------------------------------------------------ */
+.cta-banner {
+  background: var(--color-ink);
+  color: var(--color-ink-inverse);
+  padding-block: var(--sp-8);
+  text-align: center;
+}
+.cta-banner__title {
+  font-size: var(--fs-display);
+  color: inherit;
+  margin-bottom: var(--sp-3);
+}
+.cta-banner .btn-primary {
+  background: var(--color-bg); color: var(--color-ink);
+}
+.cta-banner .btn-primary:hover { background: var(--color-taupe); }
+
+/* ------------------------------------------------------------
+   13. Image Reveal wrapper (for JS scroll reveal)
+   ------------------------------------------------------------ */
+[data-reveal-image] {
+  overflow: hidden;
+  clip-path: inset(0 0 0 0);
+}
+[data-reveal] {
+  /* Initial state handled by JS */
+}
+
+/* ------------------------------------------------------------
+   14. Section padding utility
+   ------------------------------------------------------------ */
+.section { padding-block: var(--sp-9); }
+@media (max-width: 767px) {
+  .section { padding-block: var(--sp-6); }
+}
+.section-alt { background: var(--color-bg-alt); }
+.section-cream { background: var(--color-cream); }
