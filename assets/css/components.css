@@ -392,3 +392,9 @@
 }
 .section-alt { background: var(--color-bg-alt); }
 .section-cream { background: var(--color-cream); }
+
+/* ------------------------------------------------------------
+   15. Hero title word-split (used by reveal.js)
+   ------------------------------------------------------------ */
+.word { display: inline-block; overflow: hidden; line-height: 1.1; }
+.word > span { display: inline-block; transform: translateY(100%); }
