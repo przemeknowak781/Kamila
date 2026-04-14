@@ -417,3 +417,53 @@
 .post-share__buttons button:hover {
   color: var(--color-walnut);
 }
+
+/* ---------- Contact ---------- */
+.contact-hero { padding-top: 160px; }
+.contact-hero h1 { font-size: var(--fs-display); margin-block: var(--sp-3); }
+.contact-hero__lead { font-size: var(--fs-h4); color: var(--color-ink-soft); max-width: 52ch; }
+
+.contact-body__inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-6);
+}
+@media (min-width: 900px) {
+  .contact-body__inner { grid-template-columns: 1.2fr 1fr; gap: var(--sp-7); }
+}
+
+.contact-body__form { max-width: 560px; }
+.contact-body__form button[type="submit"] { align-self: flex-start; margin-top: var(--sp-2); }
+
+.contact-info {
+  padding-block: var(--sp-4);
+  border-bottom: 1px solid var(--color-line);
+}
+.contact-info:first-child { padding-top: 0; }
+.contact-info ul {
+  list-style: none; padding: 0;
+  display: flex; flex-direction: column;
+  gap: var(--sp-1);
+  margin-top: var(--sp-2);
+  font-family: var(--font-display);
+  font-size: var(--fs-h4);
+}
+.contact-info a:hover { color: var(--color-walnut); }
+.contact-info p {
+  margin-top: var(--sp-2);
+  color: var(--color-ink-soft);
+  font-family: var(--font-body);
+}
+.contact-map { margin-top: var(--sp-4); }
+
+/* Select placeholder "empty" state handling */
+.field-select select {
+  appearance: none;
+  padding-right: 24px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--color-ink-soft) 50%),
+                    linear-gradient(135deg, var(--color-ink-soft) 50%, transparent 50%);
+  background-position: calc(100% - 12px) 55%, calc(100% - 6px) 55%;
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+.field-select select:required:invalid { color: var(--color-ink-soft); }

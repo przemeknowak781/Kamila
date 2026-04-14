@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Design K. Interior Studio</title>
+  <meta name="description" content="Napisz, zadzwoń, umów konsultację. Odpowiadam w ciągu 24h.">
+
+  <meta property="og:title" content="Kontakt — Design K. Interior Studio">
+  <meta property="og:description" content="Napisz, zadzwoń, umów konsultację. Odpowiadam w ciągu 24h.">
+  <meta property="og:image" content="/assets/images/og/og-default.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://designk.pl/kontakt.html">
+  <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin,latin-ext">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="site-header" data-nav>
+    <div class="site-header__inner container">
+      <a href="/" class="site-header__logo" aria-label="Design K. Interior Studio — strona główna">
+        <img src="/assets/images/logo/logo.png" alt="Design K. Interior Studio" width="120" height="48">
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja">
+        <ul class="site-nav__list">
+          <li><a href="/o-mnie.html">O mnie</a></li>
+          <li><a href="/portfolio.html">Portfolio</a></li>
+          <li><a href="/oferta.html">Oferta</a></li>
+          <li><a href="/blog/">Journal</a></li>
+          <li><a href="/kontakt.html" class="btn btn-outline">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="site-nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+      <ul>
+        <li><a href="/o-mnie.html">O mnie</a></li>
+        <li><a href="/portfolio.html">Portfolio</a></li>
+        <li><a href="/oferta.html">Oferta</a></li>
+        <li><a href="/blog/">Journal</a></li>
+        <li><a href="/kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact-hero section" data-hero-sentinel>
+      <div class="container">
+        <p class="eyebrow">Kontakt</p>
+        <h1>Zacznijmy od rozmowy.</h1>
+        <p class="contact-hero__lead">Bez zobowiązań, bez oceniania Twojego Pinterest-boarda. Napisz co masz, a powiem co możemy zrobić.</p>
+      </div>
+    </section>
+
+    <section class="contact-body section">
+      <div class="container contact-body__inner">
+
+        <div class="contact-body__form">
+          <form class="form" data-contact-form action="https://formspree.io/f/TODO_ENDPOINT" method="POST">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
+
+            <div class="field">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Imię *</label>
+            </div>
+
+            <div class="field">
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <label for="email">E-mail *</label>
+            </div>
+
+            <div class="field">
+              <input type="tel" id="phone" name="phone" placeholder=" ">
+              <label for="phone">Telefon</label>
+            </div>
+
+            <div class="field">
+              <input type="number" id="area" name="area" placeholder=" " min="1" max="2000">
+              <label for="area">Metraż (m²)</label>
+            </div>
+
+            <div class="field field-select">
+              <select id="type" name="type" required>
+                <option value="" disabled selected hidden></option>
+                <option value="mieszkanie">Mieszkanie</option>
+                <option value="dom">Dom</option>
+                <option value="komercyjny">Lokal komercyjny</option>
+                <option value="inne">Inne</option>
+              </select>
+              <label for="type">Typ projektu *</label>
+            </div>
+
+            <div class="field field-select">
+              <select id="budget" name="budget">
+                <option value="" disabled selected hidden></option>
+                <option value="do-50k">do 50 tys.</option>
+                <option value="50-150k">50 - 150 tys.</option>
+                <option value="150-300k">150 - 300 tys.</option>
+                <option value="300k-plus">300+ tys.</option>
+                <option value="nie-wiem">nie wiem jeszcze</option>
+              </select>
+              <label for="budget">Budżet</label>
+            </div>
+
+            <div class="field">
+              <textarea id="message" name="message" placeholder=" " required rows="5"></textarea>
+              <label for="message">Wiadomość *</label>
+            </div>
+
+            <div class="field-checkbox">
+              <input type="checkbox" id="rodo" name="rodo" required>
+              <label for="rodo">Wyrażam zgodę na przetwarzanie moich danych osobowych zgodnie z <a href="/polityka-prywatnosci.html" style="text-decoration: underline;">polityką prywatności</a>. *</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Wyślij wiadomość</button>
+            <p class="form__status" data-form-status aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-body__info">
+          <div class="contact-info">
+            <p class="eyebrow">Bezpośredni kontakt</p>
+            <ul>
+              <li><a href="mailto:kontakt@designk.pl">kontakt@designk.pl</a></li>
+              <li><a href="tel:+48000000000">+48 000 000 000</a></li>
+              <li>Pn – Pt · 9:00 – 17:00</li>
+            </ul>
+          </div>
+
+          <div class="contact-info">
+            <p class="eyebrow">Social</p>
+            <ul>
+              <li><a href="https://instagram.com/designk" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://pinterest.com/designk" target="_blank" rel="noopener">Pinterest</a></li>
+            </ul>
+          </div>
+
+          <div class="contact-info">
+            <p class="eyebrow">Studio</p>
+            <p>ul. Przykładowa 00<br>59-900 Zgorzelec<br>Polska</p>
+          </div>
+
+          <div class="contact-map" aria-hidden="true">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=14.99%2C51.13%2C15.03%2C51.17&amp;layer=mapnik"
+              loading="lazy"
+              title="Mapa lokalizacji studia"
+              style="width: 100%; aspect-ratio: 4/3; border: 0;"></iframe>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="/assets/images/logo/logo-light.png" alt="Design K. Interior Studio">
+          <p class="site-footer__tagline">Wnętrza ze znakiem K.</p>
+        </div>
+        <div>
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="/o-mnie.html">O mnie</a></li>
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/oferta.html">Oferta</a></li>
+            <li><a href="/blog/">Journal</a></li>
+            <li><a href="/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>kontakt@designk.pl</li>
+            <li>+48 000 000 000</li>
+            <li>Instagram / Pinterest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Design K. Interior Studio</span>
+        <span class="eyebrow" style="color: var(--color-stone);">INTERIOR STUDIO · EST. 2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/lib/gsap.min.js" defer></script>
+  <script src="/assets/js/lib/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
