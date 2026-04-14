@@ -83,7 +83,17 @@ body.page-home .site-header:not(.is-scrolled) .site-nav__toggle span {
   display: flex; align-items: center; justify-content: space-between;
   padding-block: var(--sp-2);
 }
-.site-header__logo img { height: 48px; width: auto; }
+.site-header__logo img {
+  height: 88px;
+  width: auto;
+  transition: height var(--dur-base) var(--ease-in-out);
+}
+@media (max-width: 767px) {
+  .site-header__logo img { height: 60px; }
+}
+.site-header.is-scrolled .site-header__logo img {
+  height: 40px;
+}
 .site-nav__list {
   display: flex; align-items: center; gap: var(--sp-4);
   list-style: none; padding: 0; margin: 0;
