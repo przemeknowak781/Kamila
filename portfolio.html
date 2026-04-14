@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Design K. Interior Studio</title>
+  <meta name="description" content="Realizacje studia projektowania wnętrz. Mieszkania, domy, lokale komercyjne.">
+
+  <meta property="og:title" content="Portfolio — Design K. Interior Studio">
+  <meta property="og:description" content="Realizacje studia projektowania wnętrz. Mieszkania, domy, lokale komercyjne.">
+  <meta property="og:image" content="/assets/images/og/og-default.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://designk.pl/portfolio.html">
+  <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin,latin-ext">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="site-header" data-nav>
+    <div class="site-header__inner container">
+      <a href="/" class="site-header__logo" aria-label="Design K. Interior Studio — strona główna">
+        <img src="/assets/images/logo/logo.png" alt="Design K. Interior Studio" width="120" height="48">
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja">
+        <ul class="site-nav__list">
+          <li><a href="/o-mnie.html">O mnie</a></li>
+          <li><a href="/portfolio.html">Portfolio</a></li>
+          <li><a href="/oferta.html">Oferta</a></li>
+          <li><a href="/blog/">Journal</a></li>
+          <li><a href="/kontakt.html" class="btn btn-outline">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="site-nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+      <ul>
+        <li><a href="/o-mnie.html">O mnie</a></li>
+        <li><a href="/portfolio.html">Portfolio</a></li>
+        <li><a href="/oferta.html">Oferta</a></li>
+        <li><a href="/blog/">Journal</a></li>
+        <li><a href="/kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="portfolio-hero section" data-hero-sentinel>
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Dziesięć wnętrz, które powstały z rozmowy.</h1>
+        <p class="portfolio-hero__lead">Od kameralnych łazienek po pełnometrażowe mieszkania i lokale. Każde wnętrze zaczyna się od tego samego pytania: kto tu będzie żył?</p>
+      </div>
+    </section>
+
+    <!-- Filter -->
+    <section class="portfolio-filter">
+      <div class="container">
+        <div class="portfolio-filter__group" role="tablist" aria-label="Filtruj realizacje">
+          <button class="portfolio-filter__btn is-active" data-filter="all" aria-selected="true">Wszystkie</button>
+          <button class="portfolio-filter__btn" data-filter="mieszkalne" aria-selected="false">Mieszkalne</button>
+          <button class="portfolio-filter__btn" data-filter="komercyjne" aria-selected="false">Komercyjne</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <section class="portfolio-grid section">
+      <div class="container">
+        <div class="portfolio-grid__items">
+          <a href="/projekty/bezowa-bawialnia.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/bezowa-bawialnia/bezowa-bawialnia-01.jpg" alt="Beżowa Bawialnia — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2024</span>
+              <h3 class="project-card__title">Beżowa Bawialnia</h3>
+            </div>
+          </a>
+          <a href="/projekty/klasyka-w-kontrascie.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/klasyka-w-kontrascie/klasyka-w-kontrascie-01.webp" alt="Klasyka w Kontraście — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2023</span>
+              <h3 class="project-card__title">Klasyka w Kontraście</h3>
+            </div>
+          </a>
+          <a href="/projekty/miekkie-formy.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/miekkie-formy/miekkie-formy-01.webp" alt="Miękkie Formy — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2023</span>
+              <h3 class="project-card__title">Miękkie Formy</h3>
+            </div>
+          </a>
+          <a href="/projekty/orzech-i-biel.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp" alt="Orzech & Biel — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2024</span>
+              <h3 class="project-card__title">Orzech & Biel</h3>
+            </div>
+          </a>
+          <a href="/projekty/pod-chmurka.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/pod-chmurka/pod-chmurka-01.webp" alt="Pod Chmurką — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2022</span>
+              <h3 class="project-card__title">Pod Chmurką</h3>
+            </div>
+          </a>
+          <a href="/projekty/salon-beauty.html" class="project-card portfolio-grid__item" data-category="komercyjne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/salon-beauty/salon-beauty-01.webp" alt="Salon Beauty — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Komercyjne · 2023</span>
+              <h3 class="project-card__title">Salon Beauty</h3>
+            </div>
+          </a>
+          <a href="/projekty/slonce-i-len.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/slonce-i-len/slonce-i-len-01.webp" alt="Słońce & Len — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2022</span>
+              <h3 class="project-card__title">Słońce & Len</h3>
+            </div>
+          </a>
+          <a href="/projekty/smash-burger-zgorzelec.html" class="project-card portfolio-grid__item" data-category="komercyjne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/smash-burger-zgorzelec/smash-burger-zgorzelec-01.webp" alt="Smash Burger w Zgorzelcu — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Komercyjne · 2024</span>
+              <h3 class="project-card__title">Smash Burger w Zgorzelcu</h3>
+            </div>
+          </a>
+          <a href="/projekty/wiatrolap-z-pejzazem.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/wiatrolap-z-pejzazem/wiatrolap-z-pejzazem-01.webp" alt="Wiatrołap z Pejzażem — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2023</span>
+              <h3 class="project-card__title">Wiatrołap z Pejzażem</h3>
+            </div>
+          </a>
+          <a href="/projekty/lazienka-noir.html" class="project-card portfolio-grid__item" data-category="mieszkalne" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/lazienka-noir/lazienka-noir-01.webp" alt="Łazienka Noir — zdjęcie realizacji" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2024</span>
+              <h3 class="project-card__title">Łazienka Noir</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <p class="eyebrow" style="color: var(--color-stone);">Zaczynamy?</p>
+        <h2 class="cta-banner__title">Zaprojektujmy Twoje wnętrze.</h2>
+        <a href="/kontakt.html" class="btn btn-primary">Umów bezpłatną konsultację</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="/assets/images/logo/logo-light.png" alt="Design K. Interior Studio">
+          <p class="site-footer__tagline">Wnętrza ze znakiem K.</p>
+        </div>
+        <div>
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="/o-mnie.html">O mnie</a></li>
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/oferta.html">Oferta</a></li>
+            <li><a href="/blog/">Journal</a></li>
+            <li><a href="/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>kontakt@designk.pl</li>
+            <li>+48 000 000 000</li>
+            <li>Instagram / Pinterest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Design K. Interior Studio</span>
+        <span class="eyebrow" style="color: var(--color-stone);">INTERIOR STUDIO · EST. 2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/lib/gsap.min.js" defer></script>
+  <script src="/assets/js/lib/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
