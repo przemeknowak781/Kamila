@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal — Design K. Interior Studio</title>
+  <meta name="description" content="Blog o projektowaniu wnętrz: kolor, materiały, proces, błędy.">
+
+  <meta property="og:title" content="Journal — Design K. Interior Studio">
+  <meta property="og:description" content="Blog o projektowaniu wnętrz: kolor, materiały, proces, błędy.">
+  <meta property="og:image" content="/assets/images/og/og-default.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://designk.pl/blog/">
+  <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin,latin-ext">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="site-header" data-nav>
+    <div class="site-header__inner container">
+      <a href="/" class="site-header__logo" aria-label="Design K. Interior Studio — strona główna">
+        <img src="/assets/images/logo/logo.png" alt="Design K. Interior Studio" width="120" height="48">
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja">
+        <ul class="site-nav__list">
+          <li><a href="/o-mnie.html">O mnie</a></li>
+          <li><a href="/portfolio.html">Portfolio</a></li>
+          <li><a href="/oferta.html">Oferta</a></li>
+          <li><a href="/blog/">Journal</a></li>
+          <li><a href="/kontakt.html" class="btn btn-outline">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="site-nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+      <ul>
+        <li><a href="/o-mnie.html">O mnie</a></li>
+        <li><a href="/portfolio.html">Portfolio</a></li>
+        <li><a href="/oferta.html">Oferta</a></li>
+        <li><a href="/blog/">Journal</a></li>
+        <li><a href="/kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="blog-hero section" data-hero-sentinel>
+      <div class="container">
+        <p class="eyebrow">Journal</p>
+        <h1>Czytelnia</h1>
+        <p class="blog-hero__lead">Notatki z pracy — o kolorze, materiałach, procesie i błędach, które spotykam u klientów.</p>
+      </div>
+    </section>
+
+    <section class="blog-list section">
+      <div class="container">
+        <div class="blog-list__grid">
+          <article class="blog-card" data-reveal>
+            <div class="blog-card__meta"><span>Kolor</span><span>6 min czytania · 2026-03-20</span></div>
+            <h2 class="blog-card__title"><a href="/blog/jak-wybrac-kolory-do-wnetrza.html">Jak wybrać kolory do wnętrza bez trzymania się trendów</a></h2>
+            <p class="blog-card__excerpt">Trendy są ciekawe, ale Twoje wnętrze nie musi ich gonić. Oto jak dobrać paletę pod siebie — i dlaczego warto zacząć od światła, a nie od Pinterest-a.</p>
+            <a href="/blog/jak-wybrac-kolory-do-wnetrza.html" class="blog-card__link">Czytaj →</a>
+          </article>
+          <article class="blog-card" data-reveal>
+            <div class="blog-card__meta"><span>Łazienka</span><span>4 min czytania · 2026-02-14</span></div>
+            <h2 class="blog-card__title"><a href="/blog/5-bledow-aranzacji-malej-lazienki.html">5 błędów aranżacji małej łazienki</a></h2>
+            <p class="blog-card__excerpt">Mała przestrzeń wybacza mniej niż duża. Tu są błędy, które widzę najczęściej — i jak ich uniknąć bez kosztownych poprawek.</p>
+            <a href="/blog/5-bledow-aranzacji-malej-lazienki.html" class="blog-card__link">Czytaj →</a>
+          </article>
+          <article class="blog-card" data-reveal>
+            <div class="blog-card__meta"><span>Proces</span><span>5 min czytania · 2026-01-28</span></div>
+            <h2 class="blog-card__title"><a href="/blog/dlaczego-warto-zaczac-od-moodboardu.html">Dlaczego warto zacząć od moodboardu</a></h2>
+            <p class="blog-card__excerpt">Wizualizacje przyjdą. Najpierw potrzeba kierunku, a ten kierunek daje moodboard — i oszczędza tygodnie zmian i kompromisów.</p>
+            <a href="/blog/dlaczego-warto-zaczac-od-moodboardu.html" class="blog-card__link">Czytaj →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <p class="eyebrow" style="color: var(--color-stone);">Zaczynamy?</p>
+        <h2 class="cta-banner__title">Zaprojektujmy Twoje wnętrze.</h2>
+        <a href="/kontakt.html" class="btn btn-primary">Umów bezpłatną konsultację</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="/assets/images/logo/logo-light.png" alt="Design K. Interior Studio">
+          <p class="site-footer__tagline">Wnętrza ze znakiem K.</p>
+        </div>
+        <div>
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="/o-mnie.html">O mnie</a></li>
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/oferta.html">Oferta</a></li>
+            <li><a href="/blog/">Journal</a></li>
+            <li><a href="/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>kontakt@designk.pl</li>
+            <li>+48 000 000 000</li>
+            <li>Instagram / Pinterest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Design K. Interior Studio</span>
+        <span class="eyebrow" style="color: var(--color-stone);">INTERIOR STUDIO · EST. 2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/lib/gsap.min.js" defer></script>
+  <script src="/assets/js/lib/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
