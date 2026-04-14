@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design K. Interior Studio — projektowanie wnętrz</title>
+  <meta name="description" content="Studio projektowania wnętrz. Mieszkania, domy, lokale. Projekty, które działają i cieszą oczy.">
+
+  <meta property="og:title" content="Design K. Interior Studio — projektowanie wnętrz">
+  <meta property="og:description" content="Studio projektowania wnętrz. Mieszkania, domy, lokale. Projekty, które działają i cieszą oczy.">
+  <meta property="og:image" content="/assets/images/og/og-default.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://designk.pl/">
+  <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
+
+  <!-- Google Fonts: Cormorant Garamond + Inter with Polish subset (latin-ext) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@400;500;600&display=swap&subset=latin,latin-ext">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="site-header" data-nav>
+    <div class="site-header__inner container">
+      <a href="/" class="site-header__logo" aria-label="Design K. Interior Studio — strona główna">
+        <img src="/assets/images/logo/logo.png" alt="Design K. Interior Studio" width="120" height="48">
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja">
+        <ul class="site-nav__list">
+          <li><a href="/o-mnie.html">O mnie</a></li>
+          <li><a href="/portfolio.html">Portfolio</a></li>
+          <li><a href="/oferta.html">Oferta</a></li>
+          <li><a href="/blog/">Journal</a></li>
+          <li><a href="/kontakt.html" class="btn btn-outline">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="site-nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+      <ul>
+        <li><a href="/o-mnie.html">O mnie</a></li>
+        <li><a href="/portfolio.html">Portfolio</a></li>
+        <li><a href="/oferta.html">Oferta</a></li>
+        <li><a href="/blog/">Journal</a></li>
+        <li><a href="/kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="home-hero section" data-hero-sentinel>
+      <div class="home-hero__inner container">
+        <div class="home-hero__text">
+          <p class="eyebrow">Interior Studio · Est. 2020</p>
+          <h1 class="home-hero__title" data-hero-title>Wnętrza ze znakiem K.</h1>
+          <p class="home-hero__lead">
+            Projektuję przestrzenie, w których widać rękę, ale czuje się spokój. Mieszkania, domy i lokale od koncepcji po ostatni detal.
+          </p>
+          <div class="home-hero__ctas">
+            <a href="/portfolio.html" class="btn btn-primary">Zobacz projekty</a>
+            <a href="/kontakt.html" class="btn btn-outline">Umów konsultację</a>
+          </div>
+        </div>
+        <div class="home-hero__media" data-reveal-image>
+          <img src="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp"
+               alt="Salon w ciepłych brązach i bieli — projekt Orzech & Biel"
+               width="800" height="1000" data-parallax>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Beżowa Bawialnia</span><span>Klasyka w Kontraście</span><span>Miękkie Formy</span>
+        <span>Orzech & Biel</span><span>Pod Chmurką</span><span>Salon Beauty</span>
+        <span>Smash Burger</span><span>Słońce & Len</span><span>Wiatrołap z Pejzażem</span>
+        <span>Łazienka Noir</span>
+        <!-- duplicate for seamless loop -->
+        <span>Beżowa Bawialnia</span><span>Klasyka w Kontraście</span><span>Miękkie Formy</span>
+        <span>Orzech & Biel</span><span>Pod Chmurką</span><span>Salon Beauty</span>
+        <span>Smash Burger</span><span>Słońce & Len</span><span>Wiatrołap z Pejzażem</span>
+        <span>Łazienka Noir</span>
+      </div>
+    </section>
+
+    <!-- INTRO SPLIT -->
+    <section class="home-intro section">
+      <div class="container home-intro__inner">
+        <div class="home-intro__media" data-reveal-image>
+          <img src="/assets/images/projekty/miekkie-formy/miekkie-formy-01.webp"
+               alt="Szkic koncepcyjny wnętrza"
+               width="800" height="1000">
+        </div>
+        <div class="home-intro__text" data-reveal>
+          <p class="eyebrow">O mnie</p>
+          <h2 class="home-intro__title">Projektuję wnętrza, w których czuje się, że ktoś tu mieszka.</h2>
+          <p>
+            Wierzę, że dobre wnętrze to takie, w którym funkcja i emocja spotykają się bez kompromisów. Pracuję nad proporcjami, światłem i detalem tak długo, aż wszystko gra.
+          </p>
+          <a href="/o-mnie.html" class="btn btn-ghost">Więcej o mnie →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="home-work section section-alt">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Wybrane realizacje</p>
+          <h2 class="section-header__title">Dziesięć wnętrz, dziesięć opowieści</h2>
+        </div>
+        <div class="home-work__grid">
+          <a href="/projekty/orzech-i-biel.html" class="project-card home-work__item home-work__item--large" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp" alt="Orzech & Biel" width="1200" height="1500" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2024</span>
+              <h3 class="project-card__title">Orzech & Biel</h3>
+            </div>
+          </a>
+          <a href="/projekty/lazienka-noir.html" class="project-card home-work__item home-work__item--small" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/lazienka-noir/lazienka-noir-01.webp" alt="Łazienka Noir" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2024</span>
+              <h3 class="project-card__title">Łazienka Noir</h3>
+            </div>
+          </a>
+          <a href="/projekty/wiatrolap-z-pejzazem.html" class="project-card home-work__item home-work__item--small" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/wiatrolap-z-pejzazem/wiatrolap-z-pejzazem-01.webp" alt="Wiatrołap z Pejzażem" width="800" height="1000" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Mieszkalne · 2023</span>
+              <h3 class="project-card__title">Wiatrołap z Pejzażem</h3>
+            </div>
+          </a>
+          <a href="/projekty/smash-burger-zgorzelec.html" class="project-card home-work__item home-work__item--large" data-reveal-image>
+            <img class="project-card__image" src="/assets/images/projekty/smash-burger-zgorzelec/smash-burger-zgorzelec-01.webp" alt="Smash Burger w Zgorzelcu" width="1200" height="1500" loading="lazy">
+            <div class="project-card__overlay">
+              <span class="project-card__meta">Komercyjne · 2024</span>
+              <h3 class="project-card__title">Smash Burger</h3>
+            </div>
+          </a>
+        </div>
+        <div class="home-work__cta">
+          <a href="/portfolio.html" class="btn btn-ghost">Zobacz wszystkie realizacje →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="home-process section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Jak pracujemy</p>
+          <h2 class="section-header__title">Cztery kroki do gotowego wnętrza</h2>
+        </div>
+        <div class="home-process__grid" data-reveal-stagger>
+          <article class="process-step">
+            <p class="process-step__num">01</p>
+            <h3>Rozmowa</h3>
+            <p>Poznajemy Twoje potrzeby, styl życia i wnętrze. Mierzę, słucham, notuję.</p>
+          </article>
+          <article class="process-step">
+            <p class="process-step__num">02</p>
+            <h3>Koncepcja</h3>
+            <p>Moodboard, układ funkcjonalny, wizualizacje. Pokazuję kierunek zanim cokolwiek kupisz.</p>
+          </article>
+          <article class="process-step">
+            <p class="process-step__num">03</p>
+            <h3>Projekt</h3>
+            <p>Rysunki techniczne, lista materiałów, projekty mebli na wymiar. Wszystko dla wykonawcy.</p>
+          </article>
+          <article class="process-step">
+            <p class="process-step__num">04</p>
+            <h3>Realizacja</h3>
+            <p>Nadzór, kontakt z wykonawcami, rozwiązywanie problemów. Ty śpisz spokojnie.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAKIETY TEASER -->
+    <section class="home-packages section section-cream">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Pakiety</p>
+          <h2 class="section-header__title">Zacznijmy od tego, czego potrzebujesz</h2>
+        </div>
+        <div class="home-packages__grid" data-reveal-stagger>
+          <article class="package-teaser">
+            <p class="eyebrow">Pakiet 1</p>
+            <h3>Koncepcja Wnętrza</h3>
+            <p>Zobacz, jak może wyglądać Twoje wnętrze, zanim zaczniesz prace.</p>
+            <p class="package-teaser__price">od 30 zł/m²</p>
+          </article>
+          <article class="package-teaser">
+            <p class="eyebrow">Pakiet 2</p>
+            <h3>Projekt Kompleksowy</h3>
+            <p>Pełny projekt, który możesz przekazać wykonawcom.</p>
+            <p class="package-teaser__price">od 180 zł/m²</p>
+          </article>
+          <article class="package-teaser">
+            <p class="eyebrow">Pakiet 3</p>
+            <h3>Nadzór Autorski</h3>
+            <p>Dla osób, które chcą mieć spokojną głowę w trakcie realizacji.</p>
+            <p class="package-teaser__price">od 210 zł/m²</p>
+          </article>
+        </div>
+        <div class="home-packages__cta">
+          <a href="/oferta.html" class="btn btn-outline">Zobacz pełną ofertę</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL TEASER -->
+    <section class="home-journal section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow">Journal</p>
+          <h2 class="section-header__title">Czytelnia</h2>
+        </div>
+        <div class="home-journal__grid" data-reveal-stagger>
+          <article class="blog-card">
+            <div class="blog-card__meta"><span>Kolor</span><span>6 min czytania</span></div>
+            <h3 class="blog-card__title">Jak wybrać kolory do wnętrza bez trzymania się trendów</h3>
+            <p class="blog-card__excerpt">Trendy są ciekawe, ale Twoje wnętrze nie musi ich gonić. Oto jak dobrać paletę pod siebie.</p>
+            <a href="/blog/jak-wybrac-kolory-do-wnetrza.html" class="blog-card__link">Czytaj →</a>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card__meta"><span>Łazienka</span><span>4 min czytania</span></div>
+            <h3 class="blog-card__title">5 błędów aranżacji małej łazienki</h3>
+            <p class="blog-card__excerpt">Mała przestrzeń wybacza mniej niż duża. Tu są błędy, które widzę najczęściej.</p>
+            <a href="/blog/5-bledow-aranzacji-malej-lazienki.html" class="blog-card__link">Czytaj →</a>
+          </article>
+          <article class="blog-card">
+            <div class="blog-card__meta"><span>Proces</span><span>5 min czytania</span></div>
+            <h3 class="blog-card__title">Dlaczego warto zacząć od moodboardu</h3>
+            <p class="blog-card__excerpt">Wizualizacje przyjdą. Najpierw potrzeba kierunku i ten kierunek daje moodboard.</p>
+            <a href="/blog/dlaczego-warto-zaczac-od-moodboardu.html" class="blog-card__link">Czytaj →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container">
+        <p class="eyebrow" style="color: var(--color-stone);">Zaczynamy?</p>
+        <h2 class="cta-banner__title">Zaprojektujmy Twoje wnętrze.</h2>
+        <a href="/kontakt.html" class="btn btn-primary">Umów bezpłatną konsultację</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="/assets/images/logo/logo-light.png" alt="Design K. Interior Studio">
+          <p class="site-footer__tagline">Wnętrza ze znakiem K.</p>
+        </div>
+        <div>
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="/o-mnie.html">O mnie</a></li>
+            <li><a href="/portfolio.html">Portfolio</a></li>
+            <li><a href="/oferta.html">Oferta</a></li>
+            <li><a href="/blog/">Journal</a></li>
+            <li><a href="/kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>kontakt@designk.pl</li>
+            <li>+48 000 000 000</li>
+            <li>Instagram / Pinterest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Design K. Interior Studio</span>
+        <span class="eyebrow" style="color: var(--color-stone);">INTERIOR STUDIO · EST. 2020</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/lib/gsap.min.js" defer></script>
+  <script src="/assets/js/lib/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
