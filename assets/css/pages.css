@@ -1,4 +1,17 @@
-/* filled by later tasks */
+/* ---------- Display-size serif: Fraunces with expressive axes ---------- */
+.portfolio-hero h1,
+.offer-hero h1,
+.blog-hero h1,
+.contact-hero h1,
+.project-hero__title,
+.post-title,
+.cta-banner__title,
+.home-intro__title,
+.about-hero__title {
+  font-variation-settings: var(--fvs-display);
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
 
 /* ---------- Home Hero: full-bleed cinematic ---------- */
 .home-hero {
@@ -85,11 +98,13 @@
 }
 .home-hero__title {
   color: var(--color-bg);
+  font-family: var(--font-display);
   font-size: clamp(3.25rem, 11vw, 10rem);
-  line-height: 0.92;
-  letter-spacing: -0.02em;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
   max-width: 14ch;
   font-weight: 500;
+  font-variation-settings: var(--fvs-display);
   text-shadow: 0 2px 32px rgba(0, 0, 0, 0.35);
 }
 

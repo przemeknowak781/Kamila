@@ -45,8 +45,9 @@ svg {
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   font-weight: 500;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
+  font-variation-settings: var(--fvs-heading);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
   color: var(--color-ink);
 }
 

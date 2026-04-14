@@ -33,8 +33,13 @@
      --------------------------------------------------------------------- */
 
   /* Font families */
-  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-display: 'Fraunces', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fraunces variation-axis presets (opsz=optical size, SOFT=curvature, WONK=quirky alternates) */
+  --fvs-display:  'opsz' 144, 'SOFT' 50, 'WONK' 1;
+  --fvs-heading:  'opsz' 48,  'SOFT' 30, 'WONK' 0;
+  --fvs-inline:   'opsz' 14,  'SOFT' 0,  'WONK' 0;
 
   /* Skala (fluid clamp) */
   --fs-display: clamp(3.5rem, 8vw, 7rem);          /* Hero */
