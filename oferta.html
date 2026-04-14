@@ -21,6 +21,80 @@
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/components.css">
   <link rel="stylesheet" href="/assets/css/pages.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://designk.pl/#business",
+    "name": "Design K. Interior Studio",
+    "description": "Studio projektowania wnętrz — mieszkania, domy, lokale komercyjne. Koncepcja, projekt kompleksowy, nadzór autorski.",
+    "url": "https://designk.pl",
+    "telephone": "+48000000000",
+    "email": "kontakt@designk.pl",
+    "image": "https://designk.pl/assets/images/og/og-default.png",
+    "logo": "https://designk.pl/assets/images/logo/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Przykładowa 00",
+      "addressLocality": "Zgorzelec",
+      "postalCode": "59-900",
+      "addressCountry": "PL"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Polska"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "priceRange": "PLN 30-210 / m²",
+    "sameAs": [
+      "https://instagram.com/designk",
+      "https://pinterest.com/designk"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Projektowanie wnętrz",
+    "provider": { "@id": "https://designk.pl/#business" },
+    "areaServed": "Polska",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Pakiety projektowe",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Koncepcja Wnętrza" },
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "30", "priceCurrency": "PLN", "referenceQuantity": { "@type": "QuantitativeValue", "value": "1", "unitText": "m²" } }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Projekt Kompleksowy" },
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "180", "priceCurrency": "PLN", "referenceQuantity": { "@type": "QuantitativeValue", "value": "1", "unitText": "m²" } }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Nadzór Autorski" },
+          "priceSpecification": { "@type": "UnitPriceSpecification", "price": "210", "priceCurrency": "PLN", "referenceQuantity": { "@type": "QuantitativeValue", "value": "1", "unitText": "m²" } }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": { "@type": "Service", "name": "Zmiany Lokatorskie" }
+        }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Przejdź do treści</a>
