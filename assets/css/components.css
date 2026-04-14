@@ -420,4 +420,6 @@ body.page-home .site-header:not(.is-scrolled) .site-nav__toggle span {
    15. Hero title word-split (used by reveal.js)
    ------------------------------------------------------------ */
 .word { display: inline-block; overflow: hidden; line-height: 1.1; }
-.word > span { display: inline-block; transform: translateY(100%); }
+.word > span { display: inline-block; will-change: transform; }
+/* JS adds .is-animating to hide initial state only when reveal runs */
+html.js-reveal-ready .word > span { transform: translateY(100%); }

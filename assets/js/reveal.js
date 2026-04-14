@@ -5,6 +5,8 @@ export function initReveal() {
 
   const { gsap, ScrollTrigger } = window;
   gsap.registerPlugin(ScrollTrigger);
+  // Signal to CSS that JS reveal is active (enables initial hidden states)
+  document.documentElement.classList.add('js-reveal-ready');
 
   // Block reveal: fade-up
   gsap.utils.toArray('[data-reveal]').forEach((el) => {
