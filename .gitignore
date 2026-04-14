@@ -8,3 +8,13 @@ node_modules/
 *.log
 /tmp/
 *.swp
+
+# Source material (original, unoptimized) — not served by the site
+/Inspiracje/
+/Logo/
+/Oferta/
+/Szkice/
+/projekty/*.jpg
+/projekty/*.jpeg
+/projekty/*.webp
+/projekty/*.png
