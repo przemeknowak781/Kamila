@@ -3,6 +3,29 @@
    Editorial luxury aesthetic, reusable building blocks.
    ============================================================ */
 
+/* Navbar over dark hero (home page): invert logo + text before scroll */
+body.page-home .site-header:not(.is-scrolled) .site-header__logo img {
+  filter: brightness(0) invert(1);
+}
+body.page-home .site-header:not(.is-scrolled) .site-nav__list a {
+  color: var(--color-bg);
+}
+body.page-home .site-header:not(.is-scrolled) .site-nav__list a:hover {
+  color: var(--color-taupe);
+}
+body.page-home .site-header:not(.is-scrolled) .site-nav__list .btn-outline {
+  border-color: rgba(245, 240, 235, 0.6);
+  color: var(--color-bg);
+}
+body.page-home .site-header:not(.is-scrolled) .site-nav__list .btn-outline:hover {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  border-color: var(--color-bg);
+}
+body.page-home .site-header:not(.is-scrolled) .site-nav__toggle span {
+  background: var(--color-bg);
+}
+
 /* ------------------------------------------------------------
    1. Buttons
    ------------------------------------------------------------ */

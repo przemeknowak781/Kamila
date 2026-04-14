@@ -17,6 +17,8 @@
   <link rel="icon" href="/assets/images/logo/logo.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/images/logo/logo.png">
 
+  <link rel="preload" as="image" href="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp" fetchpriority="high">
+
   <!-- Google Fonts: Cormorant Garamond + Inter with Polish subset (latin-ext) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +68,7 @@
   }
   </script>
 </head>
-<body>
+<body class="page-home">
   <a href="#main" class="skip-link">Przejdź do treści</a>
 
   <header class="site-header" data-nav>
@@ -99,24 +101,40 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="home-hero section" data-hero-sentinel>
-      <div class="home-hero__inner container">
-        <div class="home-hero__text">
-          <p class="eyebrow">Interior Studio · Est. 2020</p>
+    <!-- HERO: full-bleed cinematic -->
+    <section class="home-hero" data-hero-sentinel>
+      <div class="home-hero__media">
+        <img src="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp"
+             alt="Wnętrze w ciepłych brązach i bieli — realizacja Design K."
+             width="1920" height="1200" fetchpriority="high">
+      </div>
+      <div class="home-hero__overlay" aria-hidden="true"></div>
+
+      <div class="home-hero__frame container">
+        <div class="home-hero__top">
+          <span class="eyebrow home-hero__eyebrow">Interior Studio · Est. 2020</span>
+          <span class="home-hero__meta">Zgorzelec · Polska</span>
+        </div>
+
+        <div class="home-hero__center">
           <h1 class="home-hero__title" data-hero-title>Wnętrza ze znakiem K.</h1>
+        </div>
+
+        <div class="home-hero__bottom">
           <p class="home-hero__lead">
-            Projektuję przestrzenie, w których widać rękę, ale czuje się spokój. Mieszkania, domy i lokale od koncepcji po ostatni detal.
+            Studio projektowania wnętrz. Od pierwszego szkicu po ostatni detal — mieszkania, domy i lokale, które działają i cieszą oczy.
           </p>
           <div class="home-hero__ctas">
             <a href="/portfolio.html" class="btn btn-primary">Zobacz projekty</a>
             <a href="/kontakt.html" class="btn btn-outline">Umów konsultację</a>
           </div>
-        </div>
-        <div class="home-hero__media" data-reveal-image>
-          <img src="/assets/images/projekty/orzech-i-biel/orzech-i-biel-01.webp"
-               alt="Salon w ciepłych brązach i bieli — projekt Orzech & Biel"
-               width="800" height="1000" data-parallax>
+          <a href="#home-intro" class="home-hero__scroll" aria-label="Przewiń w dół">
+            <span>Scroll</span>
+            <svg width="12" height="36" viewBox="0 0 12 36" fill="none" aria-hidden="true">
+              <line x1="6" y1="0" x2="6" y2="28" stroke="currentColor" stroke-width="1"/>
+              <path d="M1 23l5 5 5-5" stroke="currentColor" stroke-width="1" fill="none"/>
+            </svg>
+          </a>
         </div>
       </div>
     </section>
@@ -137,7 +155,7 @@
     </section>
 
     <!-- INTRO SPLIT -->
-    <section class="home-intro section">
+    <section id="home-intro" class="home-intro section">
       <div class="container home-intro__inner">
         <div class="home-intro__media" data-reveal-image>
           <img src="/assets/images/projekty/miekkie-formy/miekkie-formy-01.webp"
